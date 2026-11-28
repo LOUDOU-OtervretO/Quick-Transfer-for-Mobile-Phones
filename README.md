@@ -13,9 +13,9 @@
 
 ## 下载
 
-安装包在 [Releases](https://github.com/LOUDOU-OtervretO/shouji-kuaichuan/releases) 或 `v1.6.1/` 目录。
+安装包在 [Releases](https://github.com/LOUDOU-OtervretO/shouji-kuaichuan/releases) 页附件中下载。
 
-解压后双击 `ShouJiKuaiChuan.exe`。第一次运行会生成通用管理员账号并写入 `首次登录.txt`（手机号 `13800138000` + 随机 6 位密码），不包含任何个人账号。
+解压后双击 `ShouJiKuaiChuan.exe`。第一次运行会生成通用管理员账号并写入 `首次登录.txt`（手机号 `00000000000` + 随机 6 位密码），不包含任何个人账号。
 
 ## 从源码运行
 
