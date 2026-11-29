@@ -1,8 +1,15 @@
-# 手机快传 2.0
+# 手机快传 2.1
 
 局域网内把手机照片 / 视频增量备份到电脑。手机和电脑连同一个 Wi-Fi，不经过外网、不上传云端。
 
-这次 2.0 系列同时更新 **网页端、Windows 桌面端、安卓端**；当前版本 **2.0.1**。
+这次 2.1 系列同时更新 **网页端、Windows 桌面端、安卓端**；当前版本 **2.1.0**。
+
+## v2.1.0
+
+- **加密与签名**：上传的照片 / 视频用 AES-256-GCM 分块加密落盘，HMAC-SHA256 绑定文件名、归属和文件指纹；读取时逐块校验，文件被替换或损坏会提示签名校验失败。
+- **最近删除（仅桌面端）**：相册里「移入最近删除」后，文件进入当前用户目录下的「最近删除」；再选中「彻底删除」。设置页可选放进 Windows 回收站或永久删除，手机端不提供删除入口。
+- **检查更新**：桌面端和手机端设置页都能检查 GitHub 最新 Release；可以直接打开下载页，也可以让程序/手机直接下载更新包。
+- **手机图库 1~10 列**：图库里的小按钮向下展开选每行个数，设置页也提供 1~10 列表。
 
 ## v2.0.1
 
@@ -21,8 +28,12 @@
 
 安装包在 [Releases](https://github.com/LOUDOU-OtervretO/Quick-Transfer-for-Mobile-Phones/releases) 页：
 
-- `ShouJiKuaiChuan_v2.0.1_win64.zip` — Windows 10/11 x64，解压后双击 `ShouJiKuaiChuan.exe`
-- `ShouJiKuaiChuan_Android_v2.0.1.apk` — 安卓 App（versionName 2.0.1 / versionCode 9）
+- `ShouJiKuaiChuan_v2.1.0_win64.zip` — Windows 10/11 x64，解压后双击 `ShouJiKuaiChuan.exe`
+- `ShouJiKuaiChuan_Android_v2.1.0.apk` — 安卓 App（versionName 2.1.0 / versionCode 10）
+
+校验值（SHA-256）：
+- Windows zip：`470B13AFC248542346549968574EB8BE8820F8363CBD43860C288020ADAC1D19`
+- Android APK：`F06EE08DD4BD7D518EFD7AE1417D3A433B819DC302590C2DAB8FAD54F690D614`
 
 Windows 包第一次运行会生成通用管理员账号并写入 `首次登录.txt`（手机号 `00000000000` + 随机 6 位密码），不包含任何个人账号。安卓 App 第一次打开需要先在网页里登录电脑端，之后才可使用相册检测和后台同步。
 
@@ -53,10 +64,10 @@ Windows 包第一次运行会生成通用管理员账号并写入 `首次登录.
 <备份目录>\
 ├─ 管理员_00000000000\照片\2026\11\28\...
 ├─ 妈妈_13900139000\照片\2026\11\28\...
-└─ .meta\   ← 去重索引 + 未完成分片，别删
+└─ .meta\   ← 去重索引 + 未完成分片 + media.key，别删
 ```
 
-每个用户一个专属子文件夹，按拍摄时间分年 / 月 / 日；重名自动加序号，永不覆盖。备份位置可在桌面端设置页选择。
+每个用户一个专属子文件夹，按拍摄时间分年 / 月 / 日；重名自动加序号，永不覆盖。备份位置可在桌面端设置页选择。2.1 的加密密钥在 `.meta/media.key`，请连同整个 `.meta` 一起备份；密钥丢失后加密文件无法恢复。
 
 ## 从源码运行
 
@@ -65,7 +76,7 @@ python server.py        # 只跑服务，浏览器打开 http://127.0.0.1:8899
 python desktop.py       # 桌面窗口（需要 pywebview / WebView2）
 ```
 
-依赖：`pywebview`、`infi.systray`、`pythonnet`；打包用 PyInstaller，配置见 `packaging/`。安卓工程见 `android/`，需要 JDK 17、Android SDK 35 和 Gradle 8.13。
+依赖：`pywebview`、`infi.systray`、`pythonnet`、`cryptography`；打包用 PyInstaller，配置见 `packaging/`。安卓工程见 `android/`，需要 JDK 17、Android SDK 35 和 Gradle 8.13。
 
 ## 历史版本
 
@@ -76,3 +87,5 @@ python desktop.py       # 桌面窗口（需要 pywebview / WebView2）
 - v1.5.x：图库 5 / 10 列、液态玻璃导航、服务端历史记录、并行显示修复、拍摄时间校准、日历三层滑动、传输提速
 - v1.4.x：账号登录、上传无上限、分片断点续传、电脑端管理页
 - v1.1：断点续传、分阶段进度、图库与记录页
+
+
