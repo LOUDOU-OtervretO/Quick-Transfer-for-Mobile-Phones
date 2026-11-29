@@ -32,7 +32,7 @@
 - `ShouJiKuaiChuan_Android_v2.1.0.apk` — 安卓 App（versionName 2.1.0 / versionCode 10）
 
 校验值（SHA-256）：
-- Windows zip：`C28C5D6117F1836FAFF3145635684A3939FCCB56452D2595A4D05B7BA6D06E8E`
+- Windows zip：`2C5664E82B6125B3E84067A7F8B2AF6F870C28D0E691001C0BD15EA948FE61FD`
 - Android APK：`F06EE08DD4BD7D518EFD7AE1417D3A433B819DC302590C2DAB8FAD54F690D614`
 
 Windows 包第一次运行会生成通用管理员账号并写入 `首次登录.txt`（手机号 `00000000000` + 随机 6 位密码），不包含任何个人账号。安卓 App 第一次打开需要先在网页里登录电脑端，之后才可使用相册检测和后台同步。
