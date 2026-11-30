@@ -2,7 +2,13 @@
 
 局域网内把手机照片 / 视频增量备份到电脑。手机和电脑连同一个 Wi-Fi，不经过外网、不上传云端。
 
-这次 2.1 系列同时更新 **网页端、Windows 桌面端、安卓端**；当前版本 **2.1.1**。
+这次 2.1 系列同时更新 **网页端、Windows 桌面端、安卓端**；当前版本 **2.1.2**。
+
+## v2.1.2
+
+- **手机图库能下载原片**：图库打开照片或视频后，右上角新增「下载」按钮，点一下就把电脑上的原文件存到手机「下载」文件夹，文件名保留中文原名。
+- **浅色模式对比度修复**：导航的计数气泡、记录条目的数量标签、左侧在线状态、提示小字这些「浅底浅字」全部换成深色，浅色主题下不再看不清。
+- **已知问题**：网址带 `?theme=light` 时主题能正确生效；下载接口补齐 `Content-Disposition`，浏览器和 WebView 都能直接存盘；旧加密容器还原在缺密钥时给出明确提示。
 
 ## v2.1.1
 
@@ -32,12 +38,12 @@
 
 安装包在 [Releases](https://github.com/LOUDOU-OtervretO/Quick-Transfer-for-Mobile-Phones/releases) 页：
 
-- `ShouJiKuaiChuan_v2.1.1_win64.zip` — Windows 10/11 x64，解压后双击 `ShouJiKuaiChuan.exe`
-- `ShouJiKuaiChuan_Android_v2.1.1.apk` — 安卓 App（versionName 2.1.1 / versionCode 11）
+- `ShouJiKuaiChuan_v2.1.2_win64.zip` — Windows 10/11 x64，解压后双击 `ShouJiKuaiChuan.exe`
+- `ShouJiKuaiChuan_Android_v2.1.2.apk` — 安卓 App（versionName 2.1.2 / versionCode 12）
 
 校验值（SHA-256）：
-- Windows zip：`0F3B57CA697E69F4A948839CC0F0CD4307EDF51169C7B98925390300BE20A830`
-- Android APK：`12DAAC843628CD619556BA2F59924A9248DF406A871F5513F9065C7EF355281C`
+- Windows zip：`BE3411A4EF4771791DFB29B2C348E3486D8C4EA71DFD2DEF66940C3B9CB06107`
+- Android APK：`C813D239EC3E9E0858AD27A4770B5A3887B0209568B9B397427532076CEB1320`
 
 Windows 包第一次运行会生成通用管理员账号并写入 `首次登录.txt`（手机号 `00000000000` + 随机 6 位密码），不包含任何个人账号。安卓 App 第一次打开需要先在网页里登录电脑端，之后才可使用相册检测和后台同步。
 
