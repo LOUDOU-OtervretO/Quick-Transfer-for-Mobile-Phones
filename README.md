@@ -2,7 +2,14 @@
 
 局域网内把手机照片 / 视频增量备份到电脑。手机和电脑连同一个 Wi-Fi，不经过外网、不上传云端。
 
-这次 2.1 系列同时更新 **网页端、Windows 桌面端、安卓端**；当前版本 **2.1.2**。
+这次 2.1 系列同时更新 **网页端、Windows 桌面端、安卓端**；当前版本 **2.1.3**。
+
+## v2.1.3
+
+- **桌面端液态玻璃**：侧栏、吸顶工具条、登录框、灯箱按钮、提示条统一换成带背景折射与镜面高光的玻璃；卡片顶边加 1px 亮边，鼠标划过时一团柔光跟着指针走。
+- **动效重做**：切页时卡片由上往下错峰浮起，按钮按下去缩一点再弹回，弹窗 / 灯箱 / 提示条改成缩放淡入；曲线换成带阻尼的弹簧，不再是一刀切的 ease。
+- **手机端同步优化**：视图切换、图库打开、底部胶囊按下都有同样的回弹手感。
+- **可降级**：性能模式仍保留 14px 模糊的玻璃观感；系统开启「减少动态效果」时动画自动关掉；不支持 SVG 折射的浏览器回退到纯模糊。
 
 ## v2.1.2
 
@@ -38,12 +45,12 @@
 
 安装包在 [Releases](https://github.com/LOUDOU-OtervretO/Quick-Transfer-for-Mobile-Phones/releases) 页：
 
-- `ShouJiKuaiChuan_v2.1.2_win64.zip` — Windows 10/11 x64，解压后双击 `ShouJiKuaiChuan.exe`
-- `ShouJiKuaiChuan_Android_v2.1.2.apk` — 安卓 App（versionName 2.1.2 / versionCode 12）
+- `ShouJiKuaiChuan_v2.1.3_win64.zip` — Windows 10/11 x64，解压后双击 `ShouJiKuaiChuan.exe`
+- `ShouJiKuaiChuan_Android_v2.1.3.apk` — 安卓 App（versionName 2.1.3 / versionCode 13）
 
 校验值（SHA-256）：
-- Windows zip：`B8F61451DCD3B7BDB1D7A0FF13420BAA74ED6158D6965E7D201D7575DB23187A`
-- Android APK：`C813D239EC3E9E0858AD27A4770B5A3887B0209568B9B397427532076CEB1320`
+- Windows zip：`51CA380508C4B3078B5A5000AEEC02A5E333CEAC6F8E34A1F134737D8CC43F5F`
+- Android APK：`4D23EF68A5C3C8FA996ADBFB9A865BBD9198F08D99FAF61CD7B984BFCFD63D90`
 
 Windows 包第一次运行会生成通用管理员账号并写入 `首次登录.txt`（手机号 `00000000000` + 随机 6 位密码），不包含任何个人账号。安卓 App 第一次打开需要先在网页里登录电脑端，之后才可使用相册检测和后台同步。
 
