@@ -69,8 +69,8 @@
 - `ShouJiKuaiChuan_Android_v0.2.2.2.apk` — 安卓 App（versionName 0.2.2.2 / versionCode 17）
 
 校验值（SHA-256）：
-- Windows zip：`645B68E98FFE0788B15F16503E24B678A911D62C046FB93844B0A7140D9D93D6`
-- Android APK：`9FB7EC13D5F3BD44A16316AB5E71F2C657DA360EC963CEE07959A4282ECBCB05`
+- Windows zip：`BBB37A95470A3104EEF6F0F8FF67032B396BD0927BAA595B322223C4CF6ECD47`
+- Android APK：`20487085F97570F6C0FD90679F34D3792853880F2A0AC6054795EB0DC12C018E`
 
 Windows 包第一次运行会生成通用管理员账号并写入 `首次登录.txt`（手机号 `00000000000` + 随机 6 位密码），不包含任何个人账号。安卓 App 第一次打开需要先在网页里登录电脑端，之后才可使用相册检测和后台同步。
 
@@ -140,4 +140,5 @@ python desktop.py       # 桌面窗口（需要 pywebview / WebView2）
 - v0.1.5.x（Bata版）：图库 5 / 10 列、液态玻璃导航、服务端历史记录、并行显示修复、拍摄时间校准、日历三层滑动、传输提速
 - v0.1.4.x（Bata版）：账号登录、上传无上限、分片断点续传、电脑端管理页
 - v0.1.1.0（Bata版）：断点续传、分阶段进度、图库与记录页
+
 
