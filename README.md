@@ -1,8 +1,13 @@
-# 手机快传 2.1
+# 手机快传 2.2
 
 局域网内把手机照片 / 视频增量备份到电脑。手机和电脑连同一个 Wi-Fi，不经过外网、不上传云端。
 
-这次 2.1 系列同时更新 **网页端、Windows 桌面端、安卓端**；当前版本 **2.1.3**。
+这次 2.2 系列同时更新 **网页端、Windows 桌面端、安卓端**；当前版本 **2.2.0**。
+
+## v2.2.0
+
+- **底部导航胶囊化**：待机只留一枚 60×46 的液态玻璃边框胶囊，完整包住当前页图标和文字，不填色、不发光；按住时按弹簧展开到 74×54，只把边框提亮；真正拖动才点亮环境光、外发光和内部高光，松手缩回并滑到目标项。
+- **全局设计收口**：主按钮、分段器、卡片的发光统一收回一档；导航标签字号校准为 10.5px；补上键盘焦点环和桌面 hover 反馈；深色和浅色两套主题各自校准边框与对比度。
 
 ## v2.1.3
 
@@ -45,12 +50,12 @@
 
 安装包在 [Releases](https://github.com/LOUDOU-OtervretO/Quick-Transfer-for-Mobile-Phones/releases) 页：
 
-- `ShouJiKuaiChuan_v2.1.3_win64.zip` — Windows 10/11 x64，解压后双击 `ShouJiKuaiChuan.exe`
-- `ShouJiKuaiChuan_Android_v2.1.3.apk` — 安卓 App（versionName 2.1.3 / versionCode 13）
+- `ShouJiKuaiChuan_v2.2.0_win64.zip` — Windows 10/11 x64，解压后双击 `ShouJiKuaiChuan.exe`
+- `ShouJiKuaiChuan_Android_v2.2.0.apk` — 安卓 App（versionName 2.2.0 / versionCode 15）
 
 校验值（SHA-256）：
-- Windows zip：`51CA380508C4B3078B5A5000AEEC02A5E333CEAC6F8E34A1F134737D8CC43F5F`
-- Android APK：`4D23EF68A5C3C8FA996ADBFB9A865BBD9198F08D99FAF61CD7B984BFCFD63D90`
+- Windows zip：`D30B21C524286BEA2317C1D0CBD7026CEDC2DE54746FF560AAE98577A89163AF`
+- Android APK：`6486016D685E5647B1AF191C112D9A744064BB1A203FC7922B94F958BB95F704`
 
 Windows 包第一次运行会生成通用管理员账号并写入 `首次登录.txt`（手机号 `00000000000` + 随机 6 位密码），不包含任何个人账号。安卓 App 第一次打开需要先在网页里登录电脑端，之后才可使用相册检测和后台同步。
 
