@@ -72,12 +72,12 @@
 
 安装包在 [Releases](https://github.com/LOUDOU-OtervretO/Quick-Transfer-for-Mobile-Phones/releases) 页：
 
-- `ShouJiKuaiChuan_v0.2.2.2_win64.zip` — Windows 10/11 x64，解压后双击 `ShouJiKuaiChuan.exe`
-- `ShouJiKuaiChuan_Android_v0.2.2.2.apk` — 安卓 App（versionName 0.2.2.2 / versionCode 17）
+- `ShouJiKuaiChuan_v0.2.2.3_win64.zip` — Windows 10/11 x64，解压后双击 `ShouJiKuaiChuan.exe`
+- `ShouJiKuaiChuan_Android_v0.2.2.3.apk` — 安卓 App（versionName 0.2.2.3 / versionCode 18）
 
 校验值（SHA-256）：
-- Windows zip：`BBB37A95470A3104EEF6F0F8FF67032B396BD0927BAA595B322223C4CF6ECD47`
-- Android APK：`20487085F97570F6C0FD90679F34D3792853880F2A0AC6054795EB0DC12C018E`
+- Windows zip：`E51C4599F68C2C2D993414D2E19259B75CE146A6B82C1124B497844BD4AF6CC7`
+- Android APK：`43504FFB72360C1AD546BDD48EB80F0606D96125C74F382E075D7B0FF069480B`
 
 Windows 包第一次运行会生成通用管理员账号并写入 `首次登录.txt`（手机号 `00000000000` + 随机 6 位密码），不包含任何个人账号。安卓 App 第一次打开需要先在网页里登录电脑端，之后才可使用相册检测和后台同步。
 
